@@ -1,0 +1,2 @@
+# Backward-compatible entry point. All dependencies are maintained in requirements.txt.
+-r requirements.txt
